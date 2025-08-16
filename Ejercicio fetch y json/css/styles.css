@@ -1,0 +1,18 @@
+body {
+    background-color: antiquewhite;
+}
+
+h1 {
+    color: brown;
+    text-align: center;
+    padding: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;
+}
+
+#container {
+    color: black;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+}
